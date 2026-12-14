@@ -1,0 +1,2 @@
+{"ts": 1797240599.605, "session": "abc123", "role": "user", "text": "xin chào"}
+{"ts": 1797240599.605, "session": "abc123", "role": "assistant", "text": "chào bạn", "interrupted": false}

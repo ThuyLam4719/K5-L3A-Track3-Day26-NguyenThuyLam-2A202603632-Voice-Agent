@@ -46,6 +46,9 @@ def build_stt(cfg: AgentConfig):
         from pipecat.services.whisper.stt import WhisperSTTService
 
         return WhisperSTTService(
+            # CPU int8 không phụ thuộc CUDA DLL trên máy chạy lab Windows.
+            device="cpu",
+            compute_type="int8",
             settings=WhisperSTTService.Settings(
                 **_drop_empty(model=model, language=_language(cfg.language))
             ),
