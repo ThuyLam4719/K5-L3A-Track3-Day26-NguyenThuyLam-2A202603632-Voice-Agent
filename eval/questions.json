@@ -1,12 +1,86 @@
 [
-  {"question": "voice agent là cái gì vậy", "expect": "Voice agent là gì?"},
-  {"question": "pipeline cascade hoạt động ra sao", "expect": "Pipeline cascade STT LLM TTS hoạt động như thế nào?"},
-  {"question": "STT là gì", "expect": "Speech-to-Text STT là gì?"},
-  {"question": "tổng hợp giọng nói text to speech", "expect": "Text-to-Speech TTS là gì?"},
-  {"question": "VAD dùng để làm gì", "expect": "VAD phát hiện giọng nói là gì?"},
-  {"question": "do tre cua voice agent", "expect": "Độ trễ latency trong voice agent là gì?"},
-  {"question": "cách giảm độ trễ cho bot", "expect": "Làm sao để giảm độ trễ?"},
-  {"question": "ngắt lời bot khi nó đang nói", "expect": "Barge-in hay ngắt lời là gì?"},
-  {"question": "giá vàng hôm nay bao nhiêu", "expect": null},
-  {"question": "thời tiết Hà Nội ngày mai", "expect": null}
+  {
+    "question": "nội dung chính của avengers infinity war là gì",
+    "expect": "Avengers Infinity War nói về điều gì?"
+  },
+  {
+    "question": "kể tên sáu viên đá vô cực trong phim",
+    "expect": "Sáu Viên đá Vô cực gồm những viên nào?"
+  },
+  {
+    "question": "sau cú búng tay của thanos chuyện gì xảy ra",
+    "expect": "Cú búng tay của Thanos trong Infinity War gây ra chuyện gì?"
+  },
+  {
+    "question": "loki và gamora chết ra sao trong infinity war",
+    "expect": "Loki và Gamora chết như thế nào trong Infinity War?"
+  },
+  {
+    "question": "bằng cách nào nhóm avengers du hành thời gian ở endgame",
+    "expect": "Nhóm Avengers du hành thời gian trong Endgame bằng cách nào?"
+  },
+  {
+    "question": "ai đã búng tay hồi sinh mọi người trong endgame",
+    "expect": "Ai là người búng tay hồi sinh mọi người trong Endgame?"
+  },
+  {
+    "question": "nhân vật nào hy sinh trong avengers endgame",
+    "expect": "Những ai đã hy sinh trong Avengers Endgame?"
+  },
+  {
+    "question": "cuối endgame captain america đi đâu",
+    "expect": "Số phận của Captain America ở cuối Endgame ra sao?"
+  },
+  {
+    "question": "làm sao loki trốn thoát được trong endgame",
+    "expect": "Loki đã trốn thoát trong Endgame như thế nào?"
+  },
+  {
+    "question": "wandavision lấy bối cảnh vào lúc nào",
+    "expect": "Bối cảnh của series WandaVision diễn ra khi nào?"
+  },
+  {
+    "question": "rào chắn hex ở westview là cái gì",
+    "expect": "Hiện tượng Hex ở thị trấn Westview là gì?"
+  },
+  {
+    "question": "agatha harkness đóng vai trò gì trong wandavision",
+    "expect": "Agatha Harkness trong WandaVision là ai?"
+  },
+  {
+    "question": "scarlet witch và cuốn sách darkhold có ý nghĩa gì",
+    "expect": "Scarlet Witch và sách Darkhold là gì?"
+  },
+  {
+    "question": "wandavision kết thúc như thế nào",
+    "expect": "Kết thúc của WandaVision như thế nào?"
+  },
+  {
+    "question": "tổ chức tva trong phim loki làm nhiệm vụ gì",
+    "expect": "Tổ chức TVA trong series Loki là gì?"
+  },
+  {
+    "question": "sylvie trong series loki là ai",
+    "expect": "Sylvie trong series Loki là ai?"
+  },
+  {
+    "question": "he who remains và cái kết loki mùa 1",
+    "expect": "He Who Remains là ai và chuyện gì xảy ra ở cuối Loki mùa 1?"
+  },
+  {
+    "question": "loki mùa 2 kết thúc ra sao",
+    "expect": "Kết thúc của Loki mùa 2 như thế nào?"
+  },
+  {
+    "question": "batman thuộc vũ trụ điện ảnh nào",
+    "expect": null
+  },
+  {
+    "question": "giá vé xem phim ngoài rạp hôm nay bao nhiêu",
+    "expect": null
+  },
+  {
+    "question": "siêu nhân superman mặc áo choàng màu gì",
+    "expect": null
+  }
 ]
