@@ -2,9 +2,9 @@
 
 ## Người nộp
 
-- Họ tên và MSSV (hoặc tên nhóm):
-- Lớp (L3A / L3B):
-- Domain đã chọn:
+- Họ tên và MSSV (hoặc tên nhóm):Nguyễn Thùy Lam - 2A202603632
+- Lớp (L3A / L3B): L3A
+- Domain đã chọn: Hỏi đáp về Vũ trụ điện ảnh Marvel
 
 ## Video demo
 
